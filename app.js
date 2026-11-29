@@ -1115,7 +1115,7 @@
 
   async function boot() {
     try {
-      const res = await fetch('./data.json');
+      const res = await fetch('./data.json?v=2', { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       state.meta = data.meta;
