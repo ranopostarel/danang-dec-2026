@@ -3,30 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#F6F4EF" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231C5B52'/%3E%3Cpath d='M8 15.5 16 9l8 6.5V23H8z' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#090A0D" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312141A'/%3E%3Crect x='0.75' y='0.75' width='30.5' height='30.5' rx='7.25' fill='none' stroke='%23ffffff' stroke-opacity='0.14' stroke-width='1.5'/%3E%3Cpath d='M8.5 15.5 16 9.5l7.5 6V22.5h-15z' fill='none' stroke='%235CE1C6' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <title>Дананг · 01–15 декабря 2026 — Подборка жилья</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
+  <div class="ambient-light" aria-hidden="true"></div>
+
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
         <div class="brand-row">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>
+          </span>
           <h1>Дананг · Жильё</h1>
           <span class="meta-pill mono">01–15 дек · 14 ночей</span>
         </div>
-        <p class="subtitle">Сторона моря: Son Tra, An Hai, Phuoc My, My An · Большой стол и дизайн · До $400 (+2 люкса)</p>
+        <p class="subtitle">Сторона моря: Son Tra, An Hai, Phuoc My, My An · Рабочий стол и дизайн · До $400 (+2 люкса)</p>
       </div>
 
       <div class="topbar-actions">
         <div class="view-switch" role="tablist" aria-label="Режим просмотра">
           <button type="button" class="view-btn is-active" data-view="list" role="tab" aria-selected="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
             <span>Список</span>
           </button>
           <button type="button" class="view-btn" data-view="map" role="tab" aria-selected="false">
@@ -35,12 +41,12 @@
           </button>
         </div>
 
-        <button type="button" id="toggleMapDesktop" class="btn-ghost desktop-only" aria-pressed="true">
+        <button type="button" id="toggleMapDesktop" class="btn-glass desktop-only" aria-pressed="true">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
           <span>Скрыть карту</span>
         </button>
 
-        <button type="button" id="favFilterBtn" class="btn-ghost" aria-pressed="false">
+        <button type="button" id="favFilterBtn" class="btn-glass" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
           <span>Избранное</span>
           <span class="count-num mono" id="favCount">0</span>
@@ -51,77 +57,85 @@
 
   <section class="controls" aria-label="Фильтры и сортировка">
     <div class="controls-inner">
-      <div class="controls-row controls-primary">
-        <div class="filter-group" role="group" aria-label="Источник">
-          <span class="filter-label">Источник</span>
-          <div class="chip-row" id="sourceFilters">
-            <button type="button" class="chip is-active" data-source="all">Все</button>
-            <button type="button" class="chip" data-source="Airbnb">Airbnb</button>
-            <button type="button" class="chip" data-source="Booking">Booking</button>
-            <button type="button" class="chip" data-source="FB Marketplace">FB</button>
+      <div class="controls-shell">
+        <div class="controls-row controls-primary">
+          <div class="filter-group" role="group" aria-label="Источник">
+            <span class="filter-label">Источник</span>
+            <div class="chip-row" id="sourceFilters">
+              <button type="button" class="chip is-active" data-source="all">Все</button>
+              <button type="button" class="chip" data-source="Airbnb">Airbnb</button>
+              <button type="button" class="chip" data-source="Booking">Booking</button>
+              <button type="button" class="chip" data-source="FB Marketplace">FB</button>
+            </div>
+          </div>
+
+          <div class="filter-divider desktop-only" aria-hidden="true"></div>
+
+          <div class="filter-group" role="group" aria-label="Зона">
+            <span class="filter-label">Зона</span>
+            <div class="chip-row" id="zoneFilters">
+              <button type="button" class="chip is-active" data-zone="all">Все зоны</button>
+              <button type="button" class="chip" data-zone="У пляжа / курортно">У пляжа</button>
+              <button type="button" class="chip" data-zone="Рядом с Brio Ventura">Рядом с Brio</button>
+            </div>
+          </div>
+
+          <div class="controls-right">
+            <label class="select-wrap">
+              <span class="sr-only">Сортировка</span>
+              <select id="sortSelect">
+                <option value="curated">Топ подборки</option>
+                <option value="work_desc">По рабочему месту</option>
+                <option value="design_desc">По дизайну</option>
+                <option value="value_desc">По цена / качество</option>
+                <option value="price_asc">Цена: сначала дешевле</option>
+                <option value="price_desc">Цена: сначала дороже</option>
+                <option value="area_desc">По площади (м²)</option>
+                <option value="beach_asc">Ближе к пляжу</option>
+                <option value="rating_desc">По рейтингу</option>
+              </select>
+            </label>
+
+            <button type="button" id="moreFiltersBtn" class="btn-glass mobile-only" aria-expanded="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/></svg>
+              <span>Фильтры</span>
+              <span class="count-num mono" id="activeFilterCount" hidden>0</span>
+            </button>
           </div>
         </div>
 
-        <div class="filter-group" role="group" aria-label="Зона">
-          <span class="filter-label">Зона</span>
-          <div class="chip-row" id="zoneFilters">
-            <button type="button" class="chip is-active" data-zone="all">Все зоны</button>
-            <button type="button" class="chip" data-zone="У пляжа / курортно">У пляжа</button>
-            <button type="button" class="chip" data-zone="Рядом с Brio Ventura">Рядом с Brio</button>
+        <div class="controls-row controls-secondary" id="secondaryFilters">
+          <div class="filter-group" role="group" aria-label="Тип жилья">
+            <span class="filter-label">Тип</span>
+            <div class="chip-row" id="typeFilters">
+              <button type="button" class="chip is-active" data-type="all">Любой</button>
+              <button type="button" class="chip" data-type="1BR">1BR</button>
+              <button type="button" class="chip" data-type="Studio">Studio</button>
+            </div>
           </div>
-        </div>
 
-        <div class="controls-right">
-          <label class="select-wrap">
-            <span class="sr-only">Сортировка</span>
-            <select id="sortSelect">
-              <option value="curated">Топ подборки</option>
-              <option value="work_desc">По рабочему месту</option>
-              <option value="design_desc">По дизайну</option>
-              <option value="value_desc">По цена / качество</option>
-              <option value="price_asc">Цена: сначала дешевле</option>
-              <option value="price_desc">Цена: сначала дороже</option>
-              <option value="area_desc">По площади (м²)</option>
-              <option value="beach_asc">Ближе к пляжу</option>
-              <option value="rating_desc">По рейтингу</option>
-            </select>
+          <div class="filter-divider desktop-only" aria-hidden="true"></div>
+
+          <label class="toggle-switch">
+            <input type="checkbox" id="freeCancelOnly" />
+            <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+            <span>Только бесплатная отмена</span>
           </label>
 
-          <button type="button" id="moreFiltersBtn" class="btn-ghost mobile-only" aria-expanded="false">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/></svg>
-            <span>Фильтры</span>
-            <span class="count-num mono" id="activeFilterCount" hidden>0</span>
-          </button>
-        </div>
-      </div>
+          <div class="filter-divider desktop-only" aria-hidden="true"></div>
 
-      <div class="controls-row controls-secondary" id="secondaryFilters">
-        <div class="filter-group" role="group" aria-label="Тип жилья">
-          <span class="filter-label">Тип</span>
-          <div class="chip-row" id="typeFilters">
-            <button type="button" class="chip is-active" data-type="all">Любой</button>
-            <button type="button" class="chip" data-type="1BR">1BR</button>
-            <button type="button" class="chip" data-type="Studio">Studio</button>
+          <div class="price-slider-wrap">
+            <div class="price-slider-head">
+              <span class="filter-label">Бюджет до</span>
+              <span class="mono price-slider-val" id="priceMaxLabel">$450</span>
+            </div>
+            <input type="range" id="priceRange" min="260" max="450" step="5" value="450" aria-label="Максимальная цена за 14 ночей" />
           </div>
-        </div>
 
-        <label class="toggle-check">
-          <input type="checkbox" id="freeCancelOnly" />
-          <span class="toggle-box" aria-hidden="true"></span>
-          <span>Только бесплатная отмена</span>
-        </label>
-
-        <div class="price-slider-wrap">
-          <div class="price-slider-head">
-            <span class="filter-label">До</span>
-            <span class="mono price-slider-val" id="priceMaxLabel">$450</span>
+          <div class="results-meta">
+            <span class="mono" id="resultsCount">12 из 12</span>
+            <button type="button" id="resetFiltersBtn" class="link-btn" hidden>Сбросить</button>
           </div>
-          <input type="range" id="priceRange" min="260" max="450" step="5" value="450" aria-label="Максимальная цена за 14 ночей" />
-        </div>
-
-        <div class="results-meta">
-          <span class="mono" id="resultsCount">12 из 12</span>
-          <button type="button" id="resetFiltersBtn" class="link-btn" hidden>Сбросить</button>
         </div>
       </div>
     </div>
@@ -132,7 +146,7 @@
       <div id="catalogGrid" class="catalog-grid"></div>
       <div id="emptyState" class="empty-state" hidden>
         <p class="empty-title">Под эти фильтры ничего не подошло</p>
-        <p class="empty-sub">Попробуйте ослабить бюджет или снять фильтр по бесплатной отмене</p>
+        <p class="empty-sub">Ослабьте лимит бюджета или снимите фильтр бесплатной отмены</p>
         <button type="button" id="emptyResetBtn" class="btn-primary">Сбросить фильтры</button>
       </div>
     </section>
@@ -146,7 +160,7 @@
             <span class="legend-item"><span class="dot dot-pin"></span>Квартиры</span>
           </div>
           <button type="button" id="fitMapBtn" class="map-btn" title="Показать все точки">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
             <span>Все</span>
           </button>
         </div>
@@ -160,7 +174,7 @@
     <div class="compare-dock-inner">
       <div class="compare-dock-items" id="compareDockItems"></div>
       <div class="compare-dock-actions">
-        <button type="button" id="clearCompareBtn" class="btn-ghost-sm">Очистить</button>
+        <button type="button" id="clearCompareBtn" class="btn-glass-sm">Очистить</button>
         <button type="button" id="openCompareBtn" class="btn-primary" disabled>Сравнить</button>
       </div>
     </div>
@@ -174,16 +188,16 @@
         <span id="lbCounter" class="lightbox-counter mono"></span>
       </div>
       <button type="button" id="lbClose" class="lightbox-close" aria-label="Закрыть">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
     </div>
     <div class="lightbox-stage" id="lbStage">
       <button type="button" id="lbPrev" class="lightbox-nav lightbox-prev" aria-label="Предыдущее фото">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
       </button>
       <img id="lbImg" src="" alt="" />
       <button type="button" id="lbNext" class="lightbox-nav lightbox-next" aria-label="Следующее фото">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
       </button>
     </div>
     <div id="lbThumbs" class="lightbox-thumbs"></div>
@@ -195,7 +209,7 @@
       <div class="modal-head">
         <div>
           <h2>Сравнение вариантов</h2>
-          <p class="subtitle">Лучшие значения в строке отмечены акцентом</p>
+          <p class="subtitle">Лучшие значения в строке выделены акцентом</p>
         </div>
         <button type="button" id="closeCompareModal" class="icon-btn" aria-label="Закрыть">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -208,6 +222,6 @@
   <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
