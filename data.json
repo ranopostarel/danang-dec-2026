@@ -1,0 +1,739 @@
+{
+  "meta": {
+    "city": "Da Nang, Vietnam",
+    "dates": "2026-12-01 — 2026-12-15 (14 ночей)",
+    "budget_max_usd": 400,
+    "anchor_home": {
+      "name": "Brio Ventura (текущее жильё Кости)",
+      "address": "30 An Đồn 5, An Hải, Sơn Trà",
+      "lat": 16.0721,
+      "lng": 108.2381
+    },
+    "generated_at": "2026-11-29 19:10 +07",
+    "total_count": 14
+  },
+  "listings": [
+    {
+      "id": "booking_han",
+      "title": "Han Apartment Da Nang",
+      "source": "Booking",
+      "price_total_usd": 319,
+      "price_per_night_usd": 23,
+      "price_vnd_approx": "8.1M VND",
+      "price_note": "Все налоги включены · Бесплатная отмена · Без предоплаты",
+      "free_cancel": true,
+      "type": "1BR",
+      "area_sqm": 45,
+      "area_exact": true,
+      "district": "Son Tra (An Hai)",
+      "zone_tag": "Рядом с Brio Ventura",
+      "address": "Mai Hac De St, Son Tra",
+      "lat": 16.0665,
+      "lng": 108.2315,
+      "walk_to_beach_min": 18,
+      "bike_to_brio_min": 3,
+      "rating": 9.8,
+      "rating_scale": 10,
+      "reviews_count": 66,
+      "badge": "Лучшая страховка · 9.8",
+      "design_score": 8.5,
+      "value_score": 9.5,
+      "work_score": 9.0,
+      "amenities": [
+        "Отдельная спальня",
+        "Кухня",
+        "King Bed",
+        "Бесплатная отмена",
+        "Без предоплаты"
+      ],
+      "pros": [
+        "45 м² с отдельной спальней за $319",
+        "Рекордный рейтинг 9.8 по 66 отзывам",
+        "0 риска: бесплатная отмена и оплата на месте",
+        "3 минуты на байке от Brio Ventura"
+      ],
+      "cons": [
+        "Ближе к реке и Мосту Дракона, до пляжа ~5 мин на байке",
+        "Дизайн спокойный базовый, не бутик"
+      ],
+      "verdict": "Самый надёжный и просторный вариант по соотношению м²/цена/рейтинг. Идеально забронить прямо сейчас как страховку.",
+      "url": "https://www.booking.com/hotel/vn/han-apartment-da-nang.html?checkin=2026-12-01&checkout=2026-12-15&group_adults=1&no_rooms=1&selected_currency=USD",
+      "contact": null,
+      "photos": [
+        "photos/booking_han/01.webp",
+        "photos/booking_han/02.webp",
+        "photos/booking_han/03.webp",
+        "photos/booking_han/04.webp",
+        "photos/booking_han/05.webp"
+      ]
+    },
+    {
+      "id": "airbnb_ami7",
+      "title": "Ami Foreign Center Da Nang 7",
+      "source": "Airbnb",
+      "price_total_usd": 259,
+      "price_per_night_usd": 18.5,
+      "price_vnd_approx": "6.6M VND",
+      "price_note": "Итого за 14 ночей со скидкой (было $304)",
+      "free_cancel": false,
+      "type": "1BR",
+      "area_sqm": 38,
+      "area_exact": false,
+      "district": "Son Tra",
+      "zone_tag": "Рядом с Brio Ventura",
+      "address": "Son Tra, Da Nang",
+      "lat": 16.0702,
+      "lng": 108.237,
+      "walk_to_beach_min": 12,
+      "bike_to_brio_min": 3,
+      "rating": 5.0,
+      "rating_scale": 5,
+      "reviews_count": 17,
+      "badge": "Топ цена/дизайн · 5.0",
+      "design_score": 9.0,
+      "value_score": 9.8,
+      "work_score": 8.5,
+      "amenities": [
+        "1BR",
+        "Большие окна",
+        "Кухня",
+        "Стиралка",
+        "Top guest favorite"
+      ],
+      "pros": [
+        "$259 за 14 ночей — дешевле почти всего приличного",
+        "Чистый рейтинг 5.0 (17 отзывов) и Top guest favorite",
+        "Много света, уютный современный интерьер"
+      ],
+      "cons": [
+        "Точный адрес виден после брони",
+        "Скидка за раннее/недельное бронирование — условия отмены проверять перед оплатой"
+      ],
+      "verdict": "Хит по соотношению цены и эстетики на стороне Son Tra.",
+      "url": "https://www.airbnb.com/rooms/1585976857693080793?check_in=2026-12-01&check_out=2026-12-15&adults=1",
+      "contact": null,
+      "photos": [
+        "photos/airbnb_ami7/01.webp",
+        "photos/airbnb_ami7/02.webp",
+        "photos/airbnb_ami7/03.webp",
+        "photos/airbnb_ami7/04.webp",
+        "photos/airbnb_ami7/05.webp"
+      ]
+    },
+    {
+      "id": "airbnb_ami8",
+      "title": "Ami Foreign Center Da Nang 8 (Large Balcony)",
+      "source": "Airbnb",
+      "price_total_usd": 276,
+      "price_per_night_usd": 20,
+      "price_vnd_approx": "7.0M VND",
+      "price_note": "Итого за 14 ночей со скидкой (было $324)",
+      "free_cancel": false,
+      "type": "1BR",
+      "area_sqm": 40,
+      "area_exact": false,
+      "district": "My An / An Thuong",
+      "zone_tag": "У пляжа / курортно",
+      "address": "My An / An Thuong, Ngu Hanh Son",
+      "lat": 16.0505,
+      "lng": 108.2455,
+      "walk_to_beach_min": 7,
+      "bike_to_brio_min": 7,
+      "rating": 4.75,
+      "rating_scale": 5,
+      "reviews_count": 16,
+      "badge": "Курортный An Thuong",
+      "design_score": 8.5,
+      "value_score": 9.3,
+      "work_score": 8.5,
+      "amenities": [
+        "Большой балкон",
+        "1BR",
+        "Кухня",
+        "Superhost"
+      ],
+      "pros": [
+        "Самый живой курортный/экспатский район An Thuong",
+        "Большой балкон и $276 за 2 недели",
+        "Пешком до пляжа My Khe и лучших кофеен"
+      ],
+      "cons": [
+        "Рейтинг 4.75 — чуть ниже соседей по сетке Ami"
+      ],
+      "verdict": "Если хочется жить в самом центре экспатской тусовки у пляжа за смешные деньги.",
+      "url": "https://www.airbnb.com/rooms/1594626944713908694?check_in=2026-12-01&check_out=2026-12-15&adults=1",
+      "contact": null,
+      "photos": [
+        "photos/airbnb_ami8/01.webp",
+        "photos/airbnb_ami8/02.webp",
+        "photos/airbnb_ami8/03.webp",
+        "photos/airbnb_ami8/04.webp",
+        "photos/airbnb_ami8/05.webp"
+      ]
+    },
+    {
+      "id": "airbnb_amisea",
+      "title": "Ami Mountain Sea Da Nang (Sea View)",
+      "source": "Airbnb",
+      "price_total_usd": 327,
+      "price_per_night_usd": 23,
+      "price_vnd_approx": "8.3M VND",
+      "price_note": "Итого за 14 ночей со скидкой (было $384)",
+      "free_cancel": false,
+      "type": "1BR",
+      "area_sqm": 42,
+      "area_exact": false,
+      "district": "Son Tra",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Son Tra (near beach), Da Nang",
+      "lat": 16.0745,
+      "lng": 108.2435,
+      "walk_to_beach_min": 6,
+      "bike_to_brio_min": 4,
+      "rating": 5.0,
+      "rating_scale": 5,
+      "reviews_count": 9,
+      "badge": "Вид на море · 5.0",
+      "design_score": 9.2,
+      "value_score": 9.0,
+      "work_score": 8.8,
+      "amenities": [
+        "Вид на море",
+        "Балкон",
+        "1BR",
+        "Кухня"
+      ],
+      "pros": [
+        "Реальный вид на море и горы Son Tra с балкона",
+        "Идеальный рейтинг 5.0",
+        "Свежий чистый дизайн, курортное ощущение"
+      ],
+      "cons": [
+        "Пока только 9 отзывов"
+      ],
+      "verdict": "Самый «курортный» по вайбу вариант из Airbnb — просыпаться с видом на океан за $23/ночь.",
+      "url": "https://www.airbnb.com/rooms/1615286400741590981?check_in=2026-12-01&check_out=2026-12-15&adults=1",
+      "contact": null,
+      "photos": [
+        "photos/airbnb_amisea/01.webp",
+        "photos/airbnb_amisea/02.webp",
+        "photos/airbnb_amisea/03.webp",
+        "photos/airbnb_amisea/04.webp",
+        "photos/airbnb_amisea/05.webp"
+      ]
+    },
+    {
+      "id": "booking_hsuites",
+      "title": "HSuites Riverside Hotel & Apartment",
+      "source": "Booking",
+      "price_total_usd": 374,
+      "price_per_night_usd": 27,
+      "price_vnd_approx": "9.5M VND",
+      "price_note": "Все налоги включены · Оплата на месте",
+      "free_cancel": true,
+      "type": "Studio",
+      "area_sqm": 43,
+      "area_exact": true,
+      "district": "Son Tra (An Hai)",
+      "zone_tag": "Рядом с Brio Ventura",
+      "address": "Mai Hac De St, Son Tra",
+      "lat": 16.0652,
+      "lng": 108.231,
+      "walk_to_beach_min": 18,
+      "bike_to_brio_min": 3,
+      "rating": 9.4,
+      "rating_scale": 10,
+      "reviews_count": 88,
+      "badge": "Бассейн на крыше · 9.4",
+      "design_score": 8.8,
+      "value_score": 8.4,
+      "work_score": 9.0,
+      "amenities": [
+        "Бассейн на крыше",
+        "Балкон",
+        "43 м²",
+        "Кухня",
+        "Оплата на месте"
+      ],
+      "pros": [
+        "Бассейн на крыше с видом на город и реку",
+        "Просторная студия 43 м² с балконом",
+        "Отельный сервис + кухня, рейтинг 9.4"
+      ],
+      "cons": [
+        "$374 — ближе к верхней границе бюджета",
+        "До пляжа 5 мин на байке"
+      ],
+      "verdict": "Для тех, кому важен отельный уровень, бассейн на крыше и простор.",
+      "url": "https://www.booking.com/hotel/vn/hsuites-riverside-and-apartment.html?checkin=2026-12-01&checkout=2026-12-15&group_adults=1&no_rooms=1&selected_currency=USD",
+      "contact": null,
+      "photos": [
+        "photos/booking_hsuites/01.webp",
+        "photos/booking_hsuites/02.webp",
+        "photos/booking_hsuites/03.webp",
+        "photos/booking_hsuites/04.webp"
+      ]
+    },
+    {
+      "id": "booking_misa",
+      "title": "Misa Hotel and Apartment",
+      "source": "Booking",
+      "price_total_usd": 374,
+      "price_per_night_usd": 27,
+      "price_vnd_approx": "9.5M VND",
+      "price_note": "Все налоги включены · Остался 1 номер по цене",
+      "free_cancel": true,
+      "type": "1BR",
+      "area_sqm": 35,
+      "area_exact": true,
+      "district": "My An / An Thuong",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Phan Ton St, My An, Ngu Hanh Son",
+      "lat": 16.053,
+      "lng": 108.245,
+      "walk_to_beach_min": 5,
+      "bike_to_brio_min": 6,
+      "rating": 9.0,
+      "rating_scale": 10,
+      "reviews_count": 79,
+      "badge": "5 мин до My Khe",
+      "design_score": 8.2,
+      "value_score": 8.3,
+      "work_score": 8.5,
+      "amenities": [
+        "1BR + гостиная",
+        "Кухня",
+        "5 мин до пляжа"
+      ],
+      "pros": [
+        "Топовая курортная улица Phan Ton (5 мин пешком до My Khe)",
+        "Отдельная спальня + гостиная, рейтинг 9.0"
+      ],
+      "cons": [
+        "35 м² — компактнее Han Apartment",
+        "Остался 1 номер по этой цене"
+      ],
+      "verdict": "Отличная локация в An Thuong, если хочешь ходить на пляж пешком и жить на Booking.",
+      "url": "https://www.booking.com/hotel/vn/misa-apartment.html?checkin=2026-12-01&checkout=2026-12-15&group_adults=1&no_rooms=1&selected_currency=USD",
+      "contact": null,
+      "photos": [
+        "photos/booking_misa/01.webp",
+        "photos/booking_misa/02.webp",
+        "photos/booking_misa/03.webp",
+        "photos/booking_misa/04.webp"
+      ]
+    },
+    {
+      "id": "airbnb_bright",
+      "title": "Bright Studio with Balcony near Dragon Bridge",
+      "source": "Airbnb",
+      "price_total_usd": 338,
+      "price_per_night_usd": 24,
+      "price_vnd_approx": "8.6M VND",
+      "price_note": "Итого за 14 ночей со сборами",
+      "free_cancel": false,
+      "type": "Studio",
+      "area_sqm": 36,
+      "area_exact": false,
+      "district": "An Hai Tay / Son Tra",
+      "zone_tag": "Рядом с Brio Ventura",
+      "address": "An Hai Tay, Son Tra",
+      "lat": 16.063,
+      "lng": 108.234,
+      "walk_to_beach_min": 14,
+      "bike_to_brio_min": 4,
+      "rating": 4.96,
+      "rating_scale": 5,
+      "reviews_count": 85,
+      "badge": "Top guest favorite · 4.96",
+      "design_score": 9.1,
+      "value_score": 8.8,
+      "work_score": 8.8,
+      "amenities": [
+        "Балкон",
+        "King Bed",
+        "Кухня",
+        "Много света",
+        "85 отзывов"
+      ],
+      "pros": [
+        "Проверенная годами: 4.96 по 85 отзывам",
+        "Очень светлый эстетичный интерьер и king bed",
+        "Тихий удобный An Hai Tay рядом с Brio"
+      ],
+      "cons": [
+        "Студия, не отдельная спальня"
+      ],
+      "verdict": "Один из самых стабильных и красивых вариантов на Airbnb — 85 восторженных отзывов не врут.",
+      "url": "https://www.airbnb.com/rooms/24761382?check_in=2026-12-01&check_out=2026-12-15&adults=1",
+      "contact": null,
+      "photos": [
+        "photos/airbnb_bright/01.webp",
+        "photos/airbnb_bright/02.webp",
+        "photos/airbnb_bright/03.webp",
+        "photos/airbnb_bright/04.webp",
+        "photos/airbnb_bright/05.webp"
+      ]
+    },
+    {
+      "id": "airbnb_harmony",
+      "title": "NM Harmony Studio Near Beach",
+      "source": "Airbnb",
+      "price_total_usd": 345,
+      "price_per_night_usd": 25,
+      "price_vnd_approx": "8.8M VND",
+      "price_note": "Итого за 14 ночей со сборами",
+      "free_cancel": false,
+      "type": "Studio",
+      "area_sqm": 35,
+      "area_exact": false,
+      "district": "Son Tra (Phuoc My)",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Phuoc My, Son Tra (near beach)",
+      "lat": 16.068,
+      "lng": 108.243,
+      "walk_to_beach_min": 5,
+      "bike_to_brio_min": 3,
+      "rating": 4.93,
+      "rating_scale": 5,
+      "reviews_count": 27,
+      "badge": "У пляжа + рядом с Brio",
+      "design_score": 8.9,
+      "value_score": 8.7,
+      "work_score": 8.5,
+      "amenities": [
+        "5 мин до пляжа",
+        "King Bed",
+        "Кухня",
+        "Стиралка"
+      ],
+      "pros": [
+        "Идеальный баланс: 5 мин пешком до пляжа и 3 мин до Brio",
+        "Рейтинг 4.93, уютный современный ремонт"
+      ],
+      "cons": [
+        "Студия, чуть дороже Ami 7/8"
+      ],
+      "verdict": "Золотая середина по локации — прямо между твоим привычным районом и пляжем.",
+      "url": "https://www.airbnb.com/rooms/1443957116712860445?check_in=2026-12-01&check_out=2026-12-15&adults=1",
+      "contact": null,
+      "photos": [
+        "photos/airbnb_harmony/01.webp",
+        "photos/airbnb_harmony/02.webp",
+        "photos/airbnb_harmony/03.webp",
+        "photos/airbnb_harmony/04.webp",
+        "photos/airbnb_harmony/05.webp"
+      ]
+    },
+    {
+      "id": "airbnb_newapt",
+      "title": "New Apt — 7 Min Walk to Beach",
+      "source": "Airbnb",
+      "price_total_usd": 367,
+      "price_per_night_usd": 26,
+      "price_vnd_approx": "9.3M VND",
+      "price_note": "Итого за 14 ночей со скидкой (было $422)",
+      "free_cancel": false,
+      "type": "1BR",
+      "area_sqm": 42,
+      "area_exact": false,
+      "district": "Son Tra (Phuoc My)",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Son Tra, 7 min to My Khe Beach",
+      "lat": 16.066,
+      "lng": 108.2415,
+      "walk_to_beach_min": 7,
+      "bike_to_brio_min": 3,
+      "rating": 4.95,
+      "rating_scale": 5,
+      "reviews_count": 59,
+      "badge": "Новая 1BR · 4.95",
+      "design_score": 9.3,
+      "value_score": 8.6,
+      "work_score": 9.0,
+      "amenities": [
+        "Новая 1BR",
+        "7 мин до пляжа",
+        "Кухня",
+        "59 отзывов"
+      ],
+      "pros": [
+        "Свежий ремонт, отдельная спальня, рейтинг 4.95 по 59 отзывам",
+        "7 минут пешком до пляжа и рядом с Brio"
+      ],
+      "cons": [
+        "$367 — верхняя часть бюджета"
+      ],
+      "verdict": "Один из самых стильных и свежих 1BR прямо рядом с пляжем.",
+      "url": "https://www.airbnb.com/rooms/1638102907788047018?check_in=2026-12-01&check_out=2026-12-15&adults=1",
+      "contact": null,
+      "photos": [
+        "photos/airbnb_newapt/01.webp",
+        "photos/airbnb_newapt/02.webp",
+        "photos/airbnb_newapt/03.webp",
+        "photos/airbnb_newapt/04.webp",
+        "photos/airbnb_newapt/05.webp"
+      ]
+    },
+    {
+      "id": "booking_lantana",
+      "title": "Lantana House Boutique Da Nang",
+      "source": "Booking",
+      "price_total_usd": 389,
+      "price_per_night_usd": 28,
+      "price_vnd_approx": "9.9M VND",
+      "price_note": "Все налоги включены · Бутик-отель от Haviland",
+      "free_cancel": true,
+      "type": "Boutique Room",
+      "area_sqm": 30,
+      "area_exact": false,
+      "district": "Son Tra (My Khe 1)",
+      "zone_tag": "У пляжа / курортно",
+      "address": "My Khe 1 St, Son Tra",
+      "lat": 16.0628,
+      "lng": 108.2448,
+      "walk_to_beach_min": 4,
+      "bike_to_brio_min": 4,
+      "rating": 8.8,
+      "rating_scale": 10,
+      "reviews_count": 579,
+      "badge": "Бутик у пляжа",
+      "design_score": 8.8,
+      "value_score": 7.9,
+      "work_score": 7.8,
+      "amenities": [
+        "4 мин до пляжа",
+        "Бутик-отель",
+        "Ежедневная уборка",
+        "Ресепшн 24/7"
+      ],
+      "pros": [
+        "Настоящий бутик-отель в 4 минутах от песка My Khe",
+        "Уборка, ресепшн, 579 отзывов"
+      ],
+      "cons": [
+        "Самый дорогой в подборке ($389)",
+        "Отельный номер ~30 м², без полноценной кухни"
+      ],
+      "verdict": "Если хочется именно бутик-отель в 4 минутах от океана и вообще не думать про быт.",
+      "url": "https://www.booking.com/hotel/vn/lantana-house-boutique-da-nang-by-haviland.html?checkin=2026-12-01&checkout=2026-12-15&group_adults=1&no_rooms=1&selected_currency=USD",
+      "contact": null,
+      "photos": [
+        "photos/booking_lantana/01.webp",
+        "photos/booking_lantana/02.webp",
+        "photos/booking_lantana/03.webp",
+        "photos/booking_lantana/04.webp",
+        "photos/booking_lantana/05.webp"
+      ]
+    },
+    {
+      "id": "booking_pergola",
+      "title": "The Pergola Design Hotel",
+      "source": "Booking",
+      "price_total_usd": 248,
+      "price_per_night_usd": 18,
+      "price_vnd_approx": "6.3M VND",
+      "price_note": "Все налоги включены · Самый бюджетный дизайн-отель",
+      "free_cancel": true,
+      "type": "Boutique Room",
+      "area_sqm": 28,
+      "area_exact": false,
+      "district": "Son Tra (Phuoc My)",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Phuoc My, Son Tra",
+      "lat": 16.0695,
+      "lng": 108.24,
+      "walk_to_beach_min": 8,
+      "bike_to_brio_min": 2,
+      "rating": 8.5,
+      "rating_scale": 10,
+      "reviews_count": 1022,
+      "badge": "Эконом-бутик · $248",
+      "design_score": 8.4,
+      "value_score": 9.2,
+      "work_score": 7.5,
+      "amenities": [
+        "Дизайн с зеленью",
+        "Ресепшн",
+        "2 мин от Brio",
+        "1022 отзыва"
+      ],
+      "pros": [
+        "$248 за все 14 ночей — минимальный бюджет",
+        "Эстетичный дизайн с зеленью и деревом",
+        "2 минуты от твоего текущего Brio"
+      ],
+      "cons": [
+        "Номер компактнее апартов, без кухни",
+        "Рейтинг 8.5 (некоторые жалуются на слышимость)"
+      ],
+      "verdict": "Лучший ультрабюджетный вариант, если хочется сохранить максимум денег, но жить красиво.",
+      "url": "https://www.booking.com/hotel/vn/pergola.html?checkin=2026-12-01&checkout=2026-12-15&group_adults=1&no_rooms=1&selected_currency=USD",
+      "contact": null,
+      "photos": [
+        "photos/booking_pergola/01.webp",
+        "photos/booking_pergola/02.webp",
+        "photos/booking_pergola/03.webp",
+        "photos/booking_pergola/04.webp",
+        "photos/booking_pergola/05.webp"
+      ]
+    },
+    {
+      "id": "wa_mt_hospitality",
+      "title": "MT Hospitality — 22 Võ Như Hưng",
+      "source": "WhatsApp Agent",
+      "price_total_usd": 355,
+      "price_per_night_usd": 25,
+      "price_vnd_approx": "9.0M VND + свет",
+      "price_note": "9 млн за 14 ночей + электричество 4.2k/кВт · Депозит 4.5 млн",
+      "free_cancel": false,
+      "type": "1BR",
+      "area_sqm": 45,
+      "area_exact": false,
+      "district": "My An / Ngu Hanh Son",
+      "zone_tag": "У пляжа / курортно",
+      "address": "22 Võ Như Hưng, Ngũ Hành Sơn",
+      "lat": 16.0488,
+      "lng": 108.2422,
+      "walk_to_beach_min": 10,
+      "bike_to_brio_min": 8,
+      "rating": null,
+      "rating_scale": null,
+      "reviews_count": 0,
+      "badge": "Живой оффер агента",
+      "design_score": 8.3,
+      "value_score": 8.0,
+      "work_score": 8.5,
+      "amenities": [
+        "Живые фото от агента",
+        "Кухня",
+        "Просторная",
+        "Район My An"
+      ],
+      "pros": [
+        "Агент уже подтвердил наличие ровно на 01.12–15.12",
+        "Курортный район My An рядом с An Thuong",
+        "Живые реальные фото без ретуши"
+      ],
+      "cons": [
+        "2 этаж без лифта",
+        "Депозит 4.5 млн VND + отдельный счёт за электричество (~$15–20)"
+      ],
+      "verdict": "Хороший прямой вариант в My An, но с депозитом и без лифта на 2-м этаже — Airbnb за те же деньги проще.",
+      "url": "https://maps.app.goo.gl/pRqFtaUAR6aT42Ub7?g_st=ic",
+      "contact": "WhatsApp +84 93 500 71 88 (Nguyen, MT Hospitality)",
+      "photos": [
+        "photos/wa_mt_hospitality/01.webp",
+        "photos/wa_mt_hospitality/02.webp",
+        "photos/wa_mt_hospitality/03.webp",
+        "photos/wa_mt_hospitality/04.webp",
+        "photos/wa_mt_hospitality/05.webp",
+        "photos/wa_mt_hospitality/06.webp"
+      ]
+    },
+    {
+      "id": "fb_donggiang",
+      "title": "29 Dong Giang St Studio (Short-Term)",
+      "source": "FB Marketplace",
+      "price_total_usd": 330,
+      "price_per_night_usd": 23.5,
+      "price_vnd_approx": "8.5M VND/мес",
+      "price_note": "Цена указана за месяц · Запрос на 2 недели уже отправлен Harry",
+      "free_cancel": false,
+      "type": "Studio",
+      "area_sqm": 35,
+      "area_exact": false,
+      "district": "Son Tra (An Hai)",
+      "zone_tag": "Рядом с Brio Ventura",
+      "address": "29 Dong Giang St, Son Tra",
+      "lat": 16.0688,
+      "lng": 108.2328,
+      "walk_to_beach_min": 15,
+      "bike_to_brio_min": 3,
+      "rating": null,
+      "rating_scale": null,
+      "reviews_count": 0,
+      "badge": "FB Short-Term · ждём цену",
+      "design_score": 8.2,
+      "value_score": 8.6,
+      "work_score": 8.2,
+      "amenities": [
+        "Short-term OK",
+        "Уборка включена",
+        "У реки и Моста Дракона",
+        "3 мин от Brio"
+      ],
+      "pros": [
+        "Прямо помечено SHORT-TERM AVAILABLE",
+        "Если отдадут за полмесяца (~5–6 млн), будет дешевле $240",
+        "3 минуты от Brio"
+      ],
+      "cons": [
+        "Ждём подтверждения цены за 2 недели от агента Harry",
+        "Возможен депозит и свет по счётчику"
+      ],
+      "verdict": "Интересная ставка на скидку напрямую — ждём ответ Harry в WhatsApp.",
+      "url": "https://www.facebook.com/marketplace/item/953215724367350/",
+      "contact": "WhatsApp +84 77 958 8617 / TG @Harrymanthai",
+      "photos": [
+        "photos/fb_donggiang/01.webp",
+        "photos/fb_donggiang/02.webp",
+        "photos/fb_donggiang/03.webp",
+        "photos/fb_donggiang/04.webp",
+        "photos/fb_donggiang/05.webp"
+      ]
+    },
+    {
+      "id": "fb_nguyendinh",
+      "title": "Nguyen Dinh St High-Floor Studio (Wide Balcony)",
+      "source": "FB Marketplace",
+      "price_total_usd": 390,
+      "price_per_night_usd": 28,
+      "price_vnd_approx": "10.0M VND/мес",
+      "price_note": "Цена за месяц (10 млн) · Нужно уточнять сдачу на 2 недели",
+      "free_cancel": false,
+      "type": "Studio",
+      "area_sqm": 40,
+      "area_exact": false,
+      "district": "Son Tra (Phuoc My)",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Nguyen Dinh St, Phuoc My, Son Tra",
+      "lat": 16.0672,
+      "lng": 108.2425,
+      "walk_to_beach_min": 6,
+      "bike_to_brio_min": 3,
+      "rating": null,
+      "rating_scale": null,
+      "reviews_count": 0,
+      "badge": "Широкий балкон + быстрый Wi-Fi",
+      "design_score": 8.7,
+      "value_score": 8.1,
+      "work_score": 9.2,
+      "amenities": [
+        "Высокий этаж",
+        "Широкий балкон",
+        "Стиралка внутри",
+        "Быстрый Wi-Fi",
+        "Лифт"
+      ],
+      "pros": [
+        "Высокий этаж с открытым видом и широким балконом",
+        "Заточена под удалёнку (быстрый Wi-Fi, тихая улица)",
+        "6 минут пешком до My Khe"
+      ],
+      "cons": [
+        "В объявлении цена за месяц и депозит 1 мес — надо уточнять 2 недели"
+      ],
+      "verdict": "Крутой рабочий вариант с широким балконом у пляжа, если агент согласится на 2 недели.",
+      "url": "https://www.facebook.com/marketplace/item/958743103972521/",
+      "contact": "TG @XuanVinh01 (Mr. Vinh)",
+      "photos": [
+        "photos/fb_nguyendinh/01.webp",
+        "photos/fb_nguyendinh/02.webp",
+        "photos/fb_nguyendinh/03.webp",
+        "photos/fb_nguyendinh/04.webp",
+        "photos/fb_nguyendinh/05.webp"
+      ]
+    }
+  ]
+}
