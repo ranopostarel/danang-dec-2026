@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <header class="topbar">
@@ -20,7 +20,7 @@
           <h1>Дананг · Жильё</h1>
           <span class="meta-pill mono">01–15 дек · 14 ночей</span>
         </div>
-        <p class="subtitle">Сторона моря: Son Tra, An Hai, Phuoc My, My An · Бюджет до $400</p>
+        <p class="subtitle">Сторона моря: Son Tra, An Hai, Phuoc My, My An · Большой стол и дизайн · До $400 (+2 люкса)</p>
       </div>
 
       <div class="topbar-actions">
@@ -56,9 +56,8 @@
           <span class="filter-label">Источник</span>
           <div class="chip-row" id="sourceFilters">
             <button type="button" class="chip is-active" data-source="all">Все</button>
-            <button type="button" class="chip" data-source="Booking">Booking</button>
             <button type="button" class="chip" data-source="Airbnb">Airbnb</button>
-            <button type="button" class="chip" data-source="WhatsApp Agent">WhatsApp</button>
+            <button type="button" class="chip" data-source="Booking">Booking</button>
             <button type="button" class="chip" data-source="FB Marketplace">FB</button>
           </div>
         </div>
@@ -76,10 +75,12 @@
           <label class="select-wrap">
             <span class="sr-only">Сортировка</span>
             <select id="sortSelect">
+              <option value="curated">Топ подборки</option>
+              <option value="work_desc">По рабочему месту</option>
+              <option value="design_desc">По дизайну</option>
+              <option value="value_desc">По цена / качество</option>
               <option value="price_asc">Цена: сначала дешевле</option>
               <option value="price_desc">Цена: сначала дороже</option>
-              <option value="value_desc">По цена / качество</option>
-              <option value="design_desc">По дизайну</option>
               <option value="area_desc">По площади (м²)</option>
               <option value="beach_asc">Ближе к пляжу</option>
               <option value="rating_desc">По рейтингу</option>
@@ -101,7 +102,6 @@
             <button type="button" class="chip is-active" data-type="all">Любой</button>
             <button type="button" class="chip" data-type="1BR">1BR</button>
             <button type="button" class="chip" data-type="Studio">Studio</button>
-            <button type="button" class="chip" data-type="Boutique Room">Boutique</button>
           </div>
         </div>
 
@@ -114,13 +114,13 @@
         <div class="price-slider-wrap">
           <div class="price-slider-head">
             <span class="filter-label">До</span>
-            <span class="mono price-slider-val" id="priceMaxLabel">$400</span>
+            <span class="mono price-slider-val" id="priceMaxLabel">$450</span>
           </div>
-          <input type="range" id="priceRange" min="240" max="400" step="5" value="400" aria-label="Максимальная цена за 14 ночей" />
+          <input type="range" id="priceRange" min="260" max="450" step="5" value="450" aria-label="Максимальная цена за 14 ночей" />
         </div>
 
         <div class="results-meta">
-          <span class="mono" id="resultsCount">14 из 14</span>
+          <span class="mono" id="resultsCount">12 из 12</span>
           <button type="button" id="resetFiltersBtn" class="link-btn" hidden>Сбросить</button>
         </div>
       </div>
@@ -208,6 +208,6 @@
   <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="app.js?v=2"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>

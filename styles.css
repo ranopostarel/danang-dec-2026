@@ -762,6 +762,53 @@ img {
   flex-shrink: 0;
 }
 
+/* Desk / Workspace callout */
+.desk-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(28, 91, 82, 0.22);
+  border-radius: var(--radius-control);
+}
+
+.desk-callout-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid rgba(28, 91, 82, 0.16);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.desk-callout-body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.desk-callout-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+.desk-callout-text {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.38;
+  color: var(--ink);
+}
+
 .price-note-row {
   display: flex;
   align-items: flex-start;

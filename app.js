@@ -1,6 +1,7 @@
 (() => {
   const STORAGE_FAV = 'danang_housing_fav_v1';
   const STORAGE_CMP = 'danang_housing_cmp_v1';
+  const DEFAULT_MAX_PRICE = 450;
 
   const state = {
     meta: null,
@@ -9,8 +10,8 @@
     zone: 'all',
     type: 'all',
     freeCancelOnly: false,
-    maxPrice: 400,
-    sort: 'price_asc',
+    maxPrice: DEFAULT_MAX_PRICE,
+    sort: 'curated',
     favoritesOnly: false,
     favorites: new Set(loadJson(STORAGE_FAV, [])),
     compare: loadJson(STORAGE_CMP, []),
@@ -122,6 +123,11 @@
 
     const sorted = [...list];
     switch (state.sort) {
+      case 'curated':
+        break;
+      case 'work_desc':
+        sorted.sort((a, b) => b.work_score - a.work_score || b.design_score - a.design_score || a.price_total_usd - b.price_total_usd);
+        break;
       case 'price_asc':
         sorted.sort((a, b) => a.price_total_usd - b.price_total_usd);
         break;
@@ -151,7 +157,7 @@
     let n = 0;
     if (state.type !== 'all') n++;
     if (state.freeCancelOnly) n++;
-    if (state.maxPrice < 400) n++;
+    if (state.maxPrice < DEFAULT_MAX_PRICE) n++;
     return n;
   }
 
@@ -161,7 +167,7 @@
       state.zone !== 'all' ||
       state.type !== 'all' ||
       state.freeCancelOnly ||
-      state.maxPrice < 400 ||
+      state.maxPrice < DEFAULT_MAX_PRICE ||
       state.favoritesOnly
     );
   }
@@ -247,6 +253,20 @@
               <span class="mono">${esc(formatRating(item))}</span>
             </span>
           </div>
+
+          ${
+            item.desk_note
+              ? `<div class="desk-callout">
+                  <div class="desk-callout-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/><path d="M9 16v4"/><path d="M15 16v4"/></svg>
+                  </div>
+                  <div class="desk-callout-body">
+                    <span class="desk-callout-label">Рабочее место</span>
+                    <p class="desk-callout-text">${esc(item.desk_note)}</p>
+                  </div>
+                </div>`
+              : ''
+          }
 
           <div class="price-note-row">
             ${item.free_cancel ? '<span class="cancel-dot" title="Бесплатная отмена"></span>' : ''}
@@ -782,6 +802,12 @@
         })),
       },
       {
+        label: 'Рабочее место',
+        cells: items.map((x) => ({
+          html: esc(x.desk_note || '—'),
+        })),
+      },
+      {
         label: 'Для работы',
         cells: items.map((x) => ({
           html: `<span class="mono">${x.work_score.toFixed(1)} / 10</span>`,
@@ -892,15 +918,15 @@
     state.zone = 'all';
     state.type = 'all';
     state.freeCancelOnly = false;
-    state.maxPrice = 400;
+    state.maxPrice = DEFAULT_MAX_PRICE;
     state.favoritesOnly = false;
 
     document.querySelectorAll('#sourceFilters .chip').forEach((c) => c.classList.toggle('is-active', c.dataset.source === 'all'));
     document.querySelectorAll('#zoneFilters .chip').forEach((c) => c.classList.toggle('is-active', c.dataset.zone === 'all'));
     document.querySelectorAll('#typeFilters .chip').forEach((c) => c.classList.toggle('is-active', c.dataset.type === 'all'));
     document.getElementById('freeCancelOnly').checked = false;
-    document.getElementById('priceRange').value = '400';
-    document.getElementById('priceMaxLabel').textContent = '$400';
+    document.getElementById('priceRange').value = String(DEFAULT_MAX_PRICE);
+    document.getElementById('priceMaxLabel').textContent = `$${DEFAULT_MAX_PRICE}`;
 
     renderAll();
   }
@@ -1115,7 +1141,7 @@
 
   async function boot() {
     try {
-      const res = await fetch('./data.json?v=2', { cache: 'no-store' });
+      const res = await fetch('./data.json?v=3', { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       state.meta = data.meta;
