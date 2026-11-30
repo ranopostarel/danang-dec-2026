@@ -2,7 +2,7 @@
   const STORAGE_FAV = 'danang_housing_fav_v1';
   const STORAGE_CMP = 'danang_housing_cmp_v1';
   const DEFAULT_MAX_PRICE = 450;
-  const MIN_PRICE = 260;
+  const MIN_PRICE = 240;
 
   const state = {
     meta: null,
@@ -1169,7 +1169,7 @@
   async function boot() {
     try {
       syncSliderFill(DEFAULT_MAX_PRICE);
-      const res = await fetch('./data.json?v=4', { cache: 'no-store' });
+      const res = await fetch('./data.json?v=5', { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       state.meta = data.meta;
