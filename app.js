@@ -1,7 +1,7 @@
 (() => {
   const STORAGE_FAV = 'danang_housing_fav_v1';
   const STORAGE_CMP = 'danang_housing_cmp_v1';
-  const DEFAULT_MAX_PRICE = 450;
+  const DEFAULT_MAX_PRICE = 800;
   const MIN_PRICE = 240;
 
   const state = {
@@ -761,7 +761,7 @@
         })),
       },
       {
-        label: 'За 14 ночей',
+        label: 'За 30 ночей (1 мес)',
         cells: items.map((x) => ({
           html: `<span class="mono" style="font-size:15px">$${x.price_total_usd}</span><br><span class="mono" style="font-size:12px;color:var(--ink-2)">${esc(x.price_vnd_approx)}</span>`,
           best: x.price_total_usd === minPrice,
@@ -1169,7 +1169,7 @@
   async function boot() {
     try {
       syncSliderFill(DEFAULT_MAX_PRICE);
-      const res = await fetch('./data.json?v=5', { cache: 'no-store' });
+      const res = await fetch('./data.json?v=6', { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       state.meta = data.meta;
