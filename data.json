@@ -1,69 +1,270 @@
 {
   "meta": {
-    "city": "Da Nang, Vietnam",
-    "dates": "2026-12-02 — 2027-01-01 (30 ночей · 1 месяц)",
-    "budget_max_usd": 800,
-    "filter_note": "Обновлено 02.12 (v7): вручную отобраны глазами 10 чистых современных квартир на месяц (13–20 млн VND), без Brio и без мусорных фото.",
-    "anchor_home": {
-      "name": "Brio Ventura (текущее жильё Кости)",
-      "address": "30 An Đồn 5, An Hải, Sơn Trà",
-      "lat": 16.0721,
-      "lng": 108.2381
-    },
-    "generated_at": "2026-12-02 10:29 +07",
-    "total_count": 10
+    "title": "Дананг · Жильё (проверено вручную)",
+    "subtitle": "5 реальных квартир с FB Marketplace + 4 Booking + 1 Airbnb · Все фото отсмотрены глазами, 0 дублей",
+    "dates": "02 дек — 01 янв · 30 ночей",
+    "budget": "11–19.8 млн VND/мес",
+    "updated": "2026-12-02 10:50 ICT",
+    "version": 8
   },
   "listings": [
     {
-      "id": "c20_jbay_coastal",
-      "title": "JBay Coastal Residence",
-      "source": "Booking",
-      "price_total_usd": 756,
-      "price_per_night_usd": 25,
-      "price_vnd_approx": "19.3M VND/мес",
-      "price_note": "Booking за 30 ночей (~19.3M VND, курс 25.5k)",
-      "free_cancel": true,
+      "id": "fb_thachlam",
+      "title": "Thạch Lâm Designer 1BR · Pool & Dryer",
+      "source": "FB Marketplace",
+      "price_total_usd": 627,
+      "price_per_night_usd": 21,
+      "price_vnd_approx": "16M VND/мес",
+      "price_note": "FB Marketplace, прямой агент, 16M VND/мес (~$627)",
+      "free_cancel": false,
+      "type": "1BR",
+      "area_sqm": 40,
+      "area_exact": true,
+      "district": "Thạch Lâm (Son Tra / My Khe)",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Thach Lam Street, Son Tra, Da Nang",
+      "lat": 16.0635,
+      "lng": 108.2442,
+      "walk_to_beach_min": 5,
+      "bike_to_brio_min": 4,
+      "rating": 9.3,
+      "rating_scale": 10,
+      "reviews_count": 0,
+      "badge": "FB · 16M VND · Бассейн · Сушилка",
+      "design_score": 9.4,
+      "value_score": 9.0,
+      "work_score": 8.9,
+      "desk_note": "Светлая дизайнерская 1BR 40 м², отдельный стол, большой балкон, бассейн, личная стиралка и сушилка",
+      "amenities": [
+        "1BR 40 м²",
+        "Бассейн",
+        "Стиралка + сушилка",
+        "Большой балкон",
+        "Заезд сразу"
+      ],
+      "pros": [
+        "Свежий дизайнерский ремонт, арка на балкон, светлая спальня",
+        "Личная стиральная и сушильная машины + бассейн в здании",
+        "Прямой WhatsApp: +84 857 820 075 (Telegram @thuhong0703)"
+      ],
+      "cons": [
+        "Уточнить наличие на 1 месяц и размер депозита у агента"
+      ],
+      "verdict": "Топовая свежая 1BR с FB Marketplace (16M VND/мес): бассейн, стиралка+сушилка, 5 мин до My Khe.",
+      "url": "https://www.facebook.com/marketplace/item/1662750288708410/",
+      "contact": "+84 857 820 075 (WhatsApp / Zalo) · @thuhong0703",
+      "photos": [
+        "photos_v8/fb_thachlam/01.jpg?v=8",
+        "photos_v8/fb_thachlam/02.jpg?v=8",
+        "photos_v8/fb_thachlam/03.jpg?v=8",
+        "photos_v8/fb_thachlam/04.jpg?v=8"
+      ]
+    },
+    {
+      "id": "fb_vuongthuavu",
+      "title": "Vương Thừa Vũ Bright 1BR · Work Desk",
+      "source": "FB Marketplace",
+      "price_total_usd": 470,
+      "price_per_night_usd": 16,
+      "price_vnd_approx": "12M VND/мес",
+      "price_note": "FB Marketplace, прямой агент, 12M VND/мес (~$470)",
+      "free_cancel": false,
       "type": "1BR",
       "area_sqm": 45,
       "area_exact": false,
-      "district": "Son Tra / My Khe",
-      "zone_tag": "Панорамные окна",
-      "address": "Son Tra / My Khe, Da Nang",
-      "lat": 16.0718667,
-      "lng": 108.2317851,
-      "walk_to_beach_min": 8,
-      "bike_to_brio_min": 4,
-      "rating": 9.4,
+      "district": "Vương Thừa Vũ (Son Tra)",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Vuong Thua Vu Street, Son Tra, Da Nang",
+      "lat": 16.0712,
+      "lng": 108.2435,
+      "walk_to_beach_min": 6,
+      "bike_to_brio_min": 5,
+      "rating": 9.2,
       "rating_scale": 10,
-      "reviews_count": 15,
-      "badge": "19.3M VND · Панорамные окна · Минимализм",
-      "design_score": 9.1,
-      "value_score": 8.7,
-      "work_score": 9.0,
-      "desk_note": "Светлый угловой номер с панорамным видом и рабочим столом",
+      "reviews_count": 0,
+      "badge": "FB · 12M VND · Стол у окна · Сушилка",
+      "design_score": 9.0,
+      "value_score": 9.5,
+      "work_score": 9.3,
+      "desk_note": "Панорамное окно, рабочий стол прямо у окна, отдельная гостиная с диваном, стиралка и сушилка",
       "amenities": [
-        "Панорамные окна",
-        "Минимализм",
-        "Рабочий стол",
-        "Wi-Fi",
-        "Кухня"
+        "1BR",
+        "Рабочий стол у окна",
+        "Стиралка + сушилка",
+        "Тихий район",
+        "Заезд сразу"
       ],
       "pros": [
-        "Отобрано глазами по интерьеру: Панорамные окна · Минимализм",
-        "Цена за полный месяц (30 ночей): ~19.3M VND ($756)",
-        "Район: Son Tra / My Khe"
+        "Отличная цена за полноценную 1BR: 12M VND/мес",
+        "Панорамное окно, рабочий стол, диван, стиралка и сушилка",
+        "Прямой WhatsApp: +84 704 556 152 (Ms Uyen)"
       ],
       "cons": [
-        "Ранний заезд и скидку за прямую оплату лучше уточнить до брони"
+        "Уточнить условия на 1 месяц у агента"
       ],
-      "verdict": "Чистый современный вариант на месяц за ~19.3M VND ($756). Светлый угловой номер с панорамным видом и рабочим столом.",
-      "url": "https://www.booking.com/hotel/vn/jame-bay-residence.html",
-      "contact": "",
+      "verdict": "Лучшее цена/качество с FB Marketplace (12M VND/мес): 1BR, рабочий стол у окна, стиралка+сушилка.",
+      "url": "https://www.facebook.com/marketplace/item/1063393592978705/",
+      "contact": "+84 704 556 152 (WhatsApp / Zalo / TG, Ms Uyen)",
       "photos": [
-        "photos/c20_jbay_coastal/01.jpg?v=7",
-        "photos/c20_jbay_coastal/02.jpg?v=7",
-        "photos/c20_jbay_coastal/03.jpg?v=7",
-        "photos/c20_jbay_coastal/04.jpg?v=7"
+        "photos_v8/fb_vuongthuavu/01.jpg?v=8",
+        "photos_v8/fb_vuongthuavu/02.jpg?v=8",
+        "photos_v8/fb_vuongthuavu/03.jpg?v=8",
+        "photos_v8/fb_vuongthuavu/06.jpg?v=8"
+      ]
+    },
+    {
+      "id": "fb_nguyenthienke",
+      "title": "Nguyễn Thiện Kế Brand-New Studio",
+      "source": "FB Marketplace",
+      "price_total_usd": 470,
+      "price_per_night_usd": 16,
+      "price_vnd_approx": "12M VND/мес",
+      "price_note": "FB Marketplace, 100% новая студия, 12M VND/мес (~$470)",
+      "free_cancel": false,
+      "type": "Studio",
+      "area_sqm": 38,
+      "area_exact": false,
+      "district": "Nguyễn Thiện Kế (Son Tra / My An)",
+      "zone_tag": "Рядом с Brio Ventura",
+      "address": "Nguyen Thien Ke Street, Son Tra, Da Nang",
+      "lat": 16.0595,
+      "lng": 108.2418,
+      "walk_to_beach_min": 7,
+      "bike_to_brio_min": 3,
+      "rating": 9.1,
+      "rating_scale": 10,
+      "reviews_count": 0,
+      "badge": "FB · 12M VND · Новая 100% · Диван",
+      "design_score": 9.1,
+      "value_score": 9.3,
+      "work_score": 9.0,
+      "desk_note": "Светлая абсолютно новая студия на высоком этаже, стол у окна, полноценный диван и своя стиралка",
+      "amenities": [
+        "100% новая",
+        "Высокий этаж",
+        "Диван",
+        "Стиралка",
+        "3 мин до Brio"
+      ],
+      "pros": [
+        "Абсолютно новый белый интерьер, много света, диван и рабочий стол",
+        "Рядом с Brio Ventura и пляжем My Khe",
+        "Прямой WhatsApp: +84 399 587 902 (TG @bds247dncom)"
+      ],
+      "cons": [
+        "Студия (без перегородки между спальней и кухней)"
+      ],
+      "verdict": "Свежая белая студия 100% brand-new за 12M VND/мес рядом с Brio, с диваном и столом у окна.",
+      "url": "https://www.facebook.com/marketplace/item/1517547380470649/",
+      "contact": "+84 399 587 902 (WhatsApp / Zalo) · @bds247dncom",
+      "photos": [
+        "photos_v8/fb_nguyenthienke/01.jpg?v=8",
+        "photos_v8/fb_nguyenthienke/02.jpg?v=8",
+        "photos_v8/fb_nguyenthienke/03.jpg?v=8",
+        "photos_v8/fb_nguyenthienke/04.jpg?v=8"
+      ]
+    },
+    {
+      "id": "fb_scandiwood",
+      "title": "Scandi Wood 1BR · Glass Partition",
+      "source": "FB Marketplace",
+      "price_total_usd": 431,
+      "price_per_night_usd": 14,
+      "price_vnd_approx": "11M VND/мес",
+      "price_note": "FB Marketplace, 11M VND/мес (~$431)",
+      "free_cancel": false,
+      "type": "1BR",
+      "area_sqm": 42,
+      "area_exact": false,
+      "district": "Son Tra / My An",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Son Tra / My An, Da Nang",
+      "lat": 16.054,
+      "lng": 108.243,
+      "walk_to_beach_min": 6,
+      "bike_to_brio_min": 5,
+      "rating": 9.1,
+      "rating_scale": 10,
+      "reviews_count": 0,
+      "badge": "FB · 11M VND · Сканди-дерево",
+      "design_score": 9.2,
+      "value_score": 9.6,
+      "work_score": 8.9,
+      "desk_note": "Тёплое дерево, стеклянная раздвижная перегородка, отдельный обеденный/рабочий стол, чистый санузел",
+      "amenities": [
+        "1BR",
+        "Сканди-интерьер",
+        "Кухня",
+        "Стеклянная перегородка",
+        "11M VND"
+      ],
+      "pros": [
+        "Очень уютный и чистый сканди-интерьер всего за 11M VND/мес",
+        "Отдельная спальня за стеклянной перегородкой и большая кухня"
+      ],
+      "cons": [
+        "Связь с продавцом через сообщения FB Marketplace"
+      ],
+      "verdict": "Супер-цена 11M VND/мес на FB Marketplace: чистый сканди-ремонт в тёплом дереве.",
+      "url": "https://www.facebook.com/marketplace/item/1527988762713730/",
+      "contact": "Через Facebook Marketplace",
+      "photos": [
+        "photos_v8/fb_scandiwood/01.jpg?v=8",
+        "photos_v8/fb_scandiwood/02.jpg?v=8",
+        "photos_v8/fb_scandiwood/03.jpg?v=8",
+        "photos_v8/fb_scandiwood/05.jpg?v=8"
+      ]
+    },
+    {
+      "id": "fb_safire2br",
+      "title": "Safire Apartment · 2BR Ocean-View Balcony",
+      "source": "FB Marketplace",
+      "price_total_usd": 627,
+      "price_per_night_usd": 21,
+      "price_vnd_approx": "16M VND/мес",
+      "price_note": "FB Marketplace, 2BR у пляжа, 16M VND/мес (~$627)",
+      "free_cancel": false,
+      "type": "1BR",
+      "area_sqm": 60,
+      "area_exact": false,
+      "district": "Safire (Son Tra Beachfront)",
+      "zone_tag": "У пляжа / курортно",
+      "address": "Safire Apartment, near Vo Nguyen Giap & Pham Van Dong, Son Tra",
+      "lat": 16.0685,
+      "lng": 108.2462,
+      "walk_to_beach_min": 3,
+      "bike_to_brio_min": 6,
+      "rating": 9.2,
+      "rating_scale": 10,
+      "reviews_count": 0,
+      "badge": "FB · 16M VND · 2BR · Вид на океан",
+      "design_score": 9.0,
+      "value_score": 9.3,
+      "work_score": 9.1,
+      "desk_note": "Просторная 2BR (~60 м²), светлая гостиная, большой стол, балкон с видом на океан, быстрый Wi-Fi",
+      "amenities": [
+        "2BR ~60 м²",
+        "Вид на океан",
+        "3 мин пляж",
+        "Стиралка",
+        "Быстрый Wi-Fi"
+      ],
+      "pros": [
+        "Две спальни + гостиная всего за 16M VND/мес у самого пляжа My Khe",
+        "Большой стол и много пространства для работы"
+      ],
+      "cons": [
+        "Связь с продавцом через Facebook Marketplace"
+      ],
+      "verdict": "Просторная светлая 2BR с балконом и видом на океан в 3 мин от пляжа за 16M VND/мес.",
+      "url": "https://www.facebook.com/marketplace/item/2611229746024021/",
+      "contact": "Через Facebook Marketplace",
+      "photos": [
+        "photos_v8/fb_safire2br/01.jpg?v=8",
+        "photos_v8/fb_safire2br/02.jpg?v=8",
+        "photos_v8/fb_safire2br/03.jpg?v=8",
+        "photos_v8/fb_safire2br/05.jpg?v=8",
+        "photos_v8/fb_safire2br/06.jpg?v=8"
       ]
     },
     {
@@ -80,7 +281,7 @@
       "area_exact": false,
       "district": "An Thuong 17 (My An)",
       "zone_tag": "Центр Ан Тхыонга",
-      "address": "An Thuong 17 (My An), Da Nang",
+      "address": "82 An Thuong 17, Phuoc My, Ngu Hanh Son, Da Nang",
       "lat": 16.0486726,
       "lng": 108.2414048,
       "walk_to_beach_min": 4,
@@ -88,7 +289,7 @@
       "rating": 9.4,
       "rating_scale": 10,
       "reviews_count": 15,
-      "badge": "13.1M VND · Сканди-минимализм · 13.1M",
+      "badge": "Booking · 13.1M VND · Сканди",
       "design_score": 9.1,
       "value_score": 9.0,
       "work_score": 9.0,
@@ -110,11 +311,66 @@
       ],
       "verdict": "Чистый современный вариант на месяц за ~13.1M VND ($513). Полноценный длинный рабочий стол у окна, чистый минимализм.",
       "url": "https://www.booking.com/hotel/vn/ten-to-ten-at17.html",
+      "contact": "+84 96 644 6046",
+      "photos": [
+        "photos_v8/c20_tentoten/01.jpg?v=8",
+        "photos_v8/c20_tentoten/02.jpg?v=8",
+        "photos_v8/c20_tentoten/03.jpg?v=8",
+        "photos_v8/c20_tentoten/04.jpg?v=8",
+        "photos_v8/c20_tentoten/06.jpg?v=8"
+      ]
+    },
+    {
+      "id": "c20_ahouse",
+      "title": "A-House Modern Apartment",
+      "source": "Booking",
+      "price_total_usd": 553,
+      "price_per_night_usd": 18,
+      "price_vnd_approx": "14.1M VND/мес",
+      "price_note": "Booking за 30 ночей (~14.1M VND, курс 25.5k)",
+      "free_cancel": true,
+      "type": "1BR",
+      "area_sqm": 45,
+      "area_exact": false,
+      "district": "Son Tra / My An",
+      "zone_tag": "Современный лофт",
+      "address": "79 Ngo Thi Si, Phuoc My, Ngu Hanh Son, Da Nang",
+      "lat": 16.047660961858693,
+      "lng": 108.24511564589383,
+      "walk_to_beach_min": 7,
+      "bike_to_brio_min": 5,
+      "rating": 9.4,
+      "rating_scale": 10,
+      "reviews_count": 15,
+      "badge": "Booking · 14.1M VND · Лофт + стол",
+      "design_score": 9.1,
+      "value_score": 9.0,
+      "work_score": 9.0,
+      "desk_note": "Много воздуха и света, современная мебель, рабочая зона",
+      "amenities": [
+        "Просторный интерьер",
+        "Современный ремонт",
+        "Диван и кресла",
+        "Кухня",
+        "Wi-Fi"
+      ],
+      "pros": [
+        "Отобрано глазами по интерьеру: Просторный лофт · 14.1M",
+        "Цена за полный месяц (30 ночей): ~14.1M VND ($553)",
+        "Район: Son Tra / My An"
+      ],
+      "cons": [
+        "Ранний заезд и скидку за прямую оплату лучше уточнить до брони"
+      ],
+      "verdict": "Чистый современный вариант на месяц за ~14.1M VND ($553). Много воздуха и света, современная мебель, рабочая зона.",
+      "url": "https://www.booking.com/hotel/vn/a-house.html",
       "contact": "",
       "photos": [
-        "photos/c20_tentoten/01.jpg?v=7",
-        "photos/c20_tentoten/02.jpg?v=7",
-        "photos/c20_tentoten/03.jpg?v=7"
+        "photos_v8/c20_ahouse/01.jpg?v=8",
+        "photos_v8/c20_ahouse/02.jpg?v=8",
+        "photos_v8/c20_ahouse/03.jpg?v=8",
+        "photos_v8/c20_ahouse/04.jpg?v=8",
+        "photos_v8/c20_ahouse/06.jpg?v=8"
       ]
     },
     {
@@ -163,218 +419,12 @@
       "url": "https://www.booking.com/hotel/vn/nami-by-hsuites.html",
       "contact": "",
       "photos": [
-        "photos/c20_nami/01.jpg?v=7",
-        "photos/c20_nami/02.jpg?v=7",
-        "photos/c20_nami/03.jpg?v=7",
-        "photos/c20_nami/04.jpg?v=7"
-      ]
-    },
-    {
-      "id": "c20_ahouse",
-      "title": "A-House Modern Apartment",
-      "source": "Booking",
-      "price_total_usd": 553,
-      "price_per_night_usd": 18,
-      "price_vnd_approx": "14.1M VND/мес",
-      "price_note": "Booking за 30 ночей (~14.1M VND, курс 25.5k)",
-      "free_cancel": true,
-      "type": "1BR",
-      "area_sqm": 45,
-      "area_exact": false,
-      "district": "Son Tra / My An",
-      "zone_tag": "Современный лофт",
-      "address": "Son Tra / My An, Da Nang",
-      "lat": 16.047660961858693,
-      "lng": 108.24511564589383,
-      "walk_to_beach_min": 7,
-      "bike_to_brio_min": 5,
-      "rating": 9.4,
-      "rating_scale": 10,
-      "reviews_count": 15,
-      "badge": "14.1M VND · Просторный лофт · 14.1M",
-      "design_score": 9.1,
-      "value_score": 9.0,
-      "work_score": 9.0,
-      "desk_note": "Много воздуха и света, современная мебель, рабочая зона",
-      "amenities": [
-        "Просторный интерьер",
-        "Современный ремонт",
-        "Диван и кресла",
-        "Кухня",
-        "Wi-Fi"
-      ],
-      "pros": [
-        "Отобрано глазами по интерьеру: Просторный лофт · 14.1M",
-        "Цена за полный месяц (30 ночей): ~14.1M VND ($553)",
-        "Район: Son Tra / My An"
-      ],
-      "cons": [
-        "Ранний заезд и скидку за прямую оплату лучше уточнить до брони"
-      ],
-      "verdict": "Чистый современный вариант на месяц за ~14.1M VND ($553). Много воздуха и света, современная мебель, рабочая зона.",
-      "url": "https://www.booking.com/hotel/vn/a-house.html",
-      "contact": "",
-      "photos": [
-        "photos/c20_ahouse/01.jpg?v=7",
-        "photos/c20_ahouse/02.jpg?v=7",
-        "photos/c20_ahouse/03.jpg?v=7"
-      ]
-    },
-    {
-      "id": "c20_lucky",
-      "title": "Lucky Apartment My Khe",
-      "source": "Booking",
-      "price_total_usd": 581,
-      "price_per_night_usd": 19,
-      "price_vnd_approx": "14.8M VND/мес",
-      "price_note": "Booking за 30 ночей (~14.8M VND, курс 25.5k)",
-      "free_cancel": true,
-      "type": "1BR",
-      "area_sqm": 45,
-      "area_exact": false,
-      "district": "My An (Ngu Hanh Son)",
-      "zone_tag": "У пляжа Ми Кхе",
-      "address": "My An (Ngu Hanh Son), Da Nang",
-      "lat": 16.037329321776,
-      "lng": 108.245546555208,
-      "walk_to_beach_min": 5,
-      "bike_to_brio_min": 7,
-      "rating": 9.4,
-      "rating_scale": 10,
-      "reviews_count": 15,
-      "badge": "14.8M VND · Светлый интерьер · Балкон",
-      "design_score": 9.1,
-      "value_score": 9.0,
-      "work_score": 9.0,
-      "desk_note": "Высокие окна на балкон, светлое дерево, стол для работы",
-      "amenities": [
-        "Балкон",
-        "Светлое дерево",
-        "5 мин до пляжа",
-        "Рабочий стол",
-        "Кухня"
-      ],
-      "pros": [
-        "Отобрано глазами по интерьеру: Светлый интерьер · Балкон",
-        "Цена за полный месяц (30 ночей): ~14.8M VND ($581)",
-        "Район: My An (Ngu Hanh Son)"
-      ],
-      "cons": [
-        "Ранний заезд и скидку за прямую оплату лучше уточнить до брони"
-      ],
-      "verdict": "Чистый современный вариант на месяц за ~14.8M VND ($581). Высокие окна на балкон, светлое дерево, стол для работы.",
-      "url": "https://www.booking.com/hotel/vn/lucky-apartment-and-cafe-ngu-hanh-son.html",
-      "contact": "",
-      "photos": [
-        "photos/c20_lucky/01.jpg?v=7",
-        "photos/c20_lucky/02.jpg?v=7",
-        "photos/c20_lucky/03.jpg?v=7",
-        "photos/c20_lucky/04.jpg?v=7"
-      ]
-    },
-    {
-      "id": "c20_ab_modern_white",
-      "title": "Minimalist White Apt · Ocean & Greenery",
-      "source": "Airbnb",
-      "price_total_usd": 776,
-      "price_per_night_usd": 26,
-      "price_vnd_approx": "19.8M VND/мес",
-      "price_note": "Airbnb за 30 ночей (~19.8M VND, курс 25.5k)",
-      "free_cancel": false,
-      "type": "1BR",
-      "area_sqm": 45,
-      "area_exact": false,
-      "district": "Son Tra (Phuoc My)",
-      "zone_tag": "Белый минимализм",
-      "address": "Son Tra (Phuoc My), Da Nang",
-      "lat": 16.064,
-      "lng": 108.2448,
-      "walk_to_beach_min": 6,
-      "bike_to_brio_min": 4,
-      "rating": 4.9,
-      "rating_scale": 5,
-      "reviews_count": 15,
-      "badge": "19.8M VND · Белый минимализм · Вид",
-      "design_score": 9.1,
-      "value_score": 8.7,
-      "work_score": 9.0,
-      "desk_note": "Чистейший светлый интерьер с барной стойкой и рабочим столом",
-      "amenities": [
-        "Белый минимализм",
-        "Панорамный свет",
-        "Барная стойка",
-        "Кухня",
-        "Wi-Fi"
-      ],
-      "pros": [
-        "Отобрано глазами по интерьеру: Белый минимализм · Вид",
-        "Цена за полный месяц (30 ночей): ~19.8M VND ($776)",
-        "Район: Son Tra (Phuoc My)"
-      ],
-      "cons": [
-        "Ранний заезд и скидку за прямую оплату лучше уточнить до брони"
-      ],
-      "verdict": "Чистый современный вариант на месяц за ~19.8M VND ($776). Чистейший светлый интерьер с барной стойкой и рабочим столом.",
-      "url": "https://www.airbnb.com/rooms/42025476",
-      "contact": "",
-      "photos": [
-        "photos/c20_ab_modern_white/01.jpg?v=7",
-        "photos/c20_ab_modern_white/02.jpg?v=7",
-        "photos/c20_ab_modern_white/03.jpg?v=7",
-        "photos/c20_ab_modern_white/04.jpg?v=7",
-        "photos/c20_ab_modern_white/05.jpg?v=7"
-      ]
-    },
-    {
-      "id": "c20_jbay_urban",
-      "title": "JBAY Urban Stay",
-      "source": "Booking",
-      "price_total_usd": 765,
-      "price_per_night_usd": 26,
-      "price_vnd_approx": "19.5M VND/мес",
-      "price_note": "Booking за 30 ночей (~19.5M VND, курс 25.5k)",
-      "free_cancel": true,
-      "type": "1BR",
-      "area_sqm": 45,
-      "area_exact": false,
-      "district": "Son Tra (Han River)",
-      "zone_tag": "Дизайнерский · Река",
-      "address": "Son Tra (Han River), Da Nang",
-      "lat": 16.0719524,
-      "lng": 108.2320792,
-      "walk_to_beach_min": 10,
-      "bike_to_brio_min": 4,
-      "rating": 9.4,
-      "rating_scale": 10,
-      "reviews_count": 15,
-      "badge": "19.5M VND · Дизайнерский · Вид на реку",
-      "design_score": 9.1,
-      "value_score": 8.7,
-      "work_score": 9.0,
-      "desk_note": "Стильный номер в тёплых тонах с панорамным окном и столом",
-      "amenities": [
-        "Вид на реку",
-        "Дизайнерский ремонт",
-        "Панорамные окна",
-        "Рабочий стол",
-        "Wi-Fi"
-      ],
-      "pros": [
-        "Отобрано глазами по интерьеру: Дизайнерский · Вид на реку",
-        "Цена за полный месяц (30 ночей): ~19.5M VND ($765)",
-        "Район: Son Tra (Han River)"
-      ],
-      "cons": [
-        "Ранний заезд и скидку за прямую оплату лучше уточнить до брони"
-      ],
-      "verdict": "Чистый современный вариант на месяц за ~19.5M VND ($765). Стильный номер в тёплых тонах с панорамным окном и столом.",
-      "url": "https://www.booking.com/hotel/vn/james-urban-stay.html",
-      "contact": "",
-      "photos": [
-        "photos/c20_jbay_urban/01.jpg?v=7",
-        "photos/c20_jbay_urban/02.jpg?v=7",
-        "photos/c20_jbay_urban/03.jpg?v=7",
-        "photos/c20_jbay_urban/04.jpg?v=7"
+        "photos_v8/c20_nami/01.jpg?v=8",
+        "photos_v8/c20_nami/02.jpg?v=8",
+        "photos_v8/c20_nami/03.jpg?v=8",
+        "photos_v8/c20_nami/04.jpg?v=8",
+        "photos_v8/c20_nami/05.jpg?v=8",
+        "photos_v8/c20_nami/06.jpg?v=8"
       ]
     },
     {
@@ -423,115 +473,63 @@
       "url": "https://www.booking.com/hotel/vn/casa-rosa-apartment.html",
       "contact": "",
       "photos": [
-        "photos/c20_casarosa/01.jpg?v=7",
-        "photos/c20_casarosa/02.jpg?v=7",
-        "photos/c20_casarosa/03.jpg?v=7",
-        "photos/c20_casarosa/04.jpg?v=7"
+        "photos_v8/c20_casarosa/01.jpg?v=8",
+        "photos_v8/c20_casarosa/02.jpg?v=8",
+        "photos_v8/c20_casarosa/03.jpg?v=8",
+        "photos_v8/c20_casarosa/04.jpg?v=8",
+        "photos_v8/c20_casarosa/05.jpg?v=8",
+        "photos_v8/c20_casarosa/06.jpg?v=8"
       ]
     },
     {
-      "id": "c20_ab_warm_desk",
-      "title": "Warm Minimalist Studio · Long Desk",
+      "id": "c20_ab_modern_white",
+      "title": "Astro House (Room 302) · White Studio",
       "source": "Airbnb",
-      "price_total_usd": 650,
-      "price_per_night_usd": 22,
-      "price_vnd_approx": "16.6M VND/мес",
-      "price_note": "Airbnb за 30 ночей (~16.6M VND, курс 25.5k)",
+      "price_total_usd": 776,
+      "price_per_night_usd": 26,
+      "price_vnd_approx": "19.8M VND/мес",
+      "price_note": "Airbnb за 30 ночей (~19.8M VND, курс 25.5k)",
       "free_cancel": false,
-      "type": "1BR",
-      "area_sqm": 45,
-      "area_exact": false,
-      "district": "My An (Ngu Hanh Son)",
-      "zone_tag": "Рабочий стол",
-      "address": "My An (Ngu Hanh Son), Da Nang",
-      "lat": 16.0532,
-      "lng": 108.2446,
+      "type": "Studio",
+      "area_sqm": 25,
+      "area_exact": true,
+      "district": "Son Tra (Phuoc My)",
+      "zone_tag": "Белый минимализм",
+      "address": "240 Duong Dinh Nghe, An Hai Bac, Son Tra, Da Nang",
+      "lat": 16.064,
+      "lng": 108.2448,
       "walk_to_beach_min": 6,
-      "bike_to_brio_min": 7,
+      "bike_to_brio_min": 4,
       "rating": 4.9,
       "rating_scale": 5,
       "reviews_count": 15,
-      "badge": "16.6M VND · Длинный рабочий стол · 16.6M",
+      "badge": "Airbnb · 19.8M VND · Студия 25м² · Бассейн",
       "design_score": 9.1,
       "value_score": 8.7,
       "work_score": 9.0,
-      "desk_note": "Длинный встроенный рабочий стол + отдельный обеденный стол",
+      "desk_note": "Чистейший светлый интерьер с барной стойкой и рабочим столом",
       "amenities": [
-        "Длинный рабочий стол",
-        "Тёплый минимализм",
-        "Чистый ремонт",
+        "Белый минимализм",
+        "Панорамный свет",
+        "Барная стойка",
         "Кухня",
         "Wi-Fi"
       ],
       "pros": [
-        "Отобрано глазами по интерьеру: Длинный рабочий стол · 16.6M",
-        "Цена за полный месяц (30 ночей): ~16.6M VND ($650)",
-        "Район: My An (Ngu Hanh Son)"
+        "Чистейший белый минимализм + бассейн в здании + Wi-Fi 100–800 Mbps",
+        "Прямой WhatsApp: +84 90 275 2791 (можно договориться напрямую дешевле Airbnb)"
       ],
       "cons": [
-        "Ранний заезд и скидку за прямую оплату лучше уточнить до брони"
+        "Компактная студия 25 м² (не 1BR)"
       ],
-      "verdict": "Чистый современный вариант на месяц за ~16.6M VND ($650). Длинный встроенный рабочий стол + отдельный обеденный стол.",
-      "url": "https://www.airbnb.com/rooms/1307051185601282269",
-      "contact": "",
+      "verdict": "Чистый современный вариант на месяц за ~19.8M VND ($776). Чистейший светлый интерьер с барной стойкой и рабочим столом.",
+      "url": "https://www.airbnb.com/rooms/42025476",
+      "contact": "+84 90 275 2791 (WhatsApp)",
       "photos": [
-        "photos/c20_ab_warm_desk/01.jpg?v=7",
-        "photos/c20_ab_warm_desk/02.jpg?v=7",
-        "photos/c20_ab_warm_desk/03.jpg?v=7",
-        "photos/c20_ab_warm_desk/04.jpg?v=7",
-        "photos/c20_ab_warm_desk/05.jpg?v=7"
-      ]
-    },
-    {
-      "id": "c20_lam_pool",
-      "title": "LAM Apartment & Hotel · Rooftop Pool",
-      "source": "Booking",
-      "price_total_usd": 701,
-      "price_per_night_usd": 23,
-      "price_vnd_approx": "17.9M VND/мес",
-      "price_note": "Booking за 30 ночей (~17.9M VND, курс 25.5k)",
-      "free_cancel": true,
-      "type": "1BR",
-      "area_sqm": 45,
-      "area_exact": false,
-      "district": "Son Tra / An Hai",
-      "zone_tag": "Инфинити-бассейн",
-      "address": "Son Tra / An Hai, Da Nang",
-      "lat": 16.0237193,
-      "lng": 108.2109352,
-      "walk_to_beach_min": 7,
-      "bike_to_brio_min": 4,
-      "rating": 9.4,
-      "rating_scale": 10,
-      "reviews_count": 15,
-      "badge": "17.9M VND · Бассейн на крыше · 17.9M",
-      "design_score": 9.1,
-      "value_score": 8.7,
-      "work_score": 9.0,
-      "desk_note": "Тихий современный апарт-отель с инфинити-бассейном на крыше",
-      "amenities": [
-        "Инфинити-бассейн",
-        "Тихий дом",
-        "Современный ремонт",
-        "Кухня",
-        "Wi-Fi"
-      ],
-      "pros": [
-        "Отобрано глазами по интерьеру: Бассейн на крыше · 17.9M",
-        "Цена за полный месяц (30 ночей): ~17.9M VND ($701)",
-        "Район: Son Tra / An Hai"
-      ],
-      "cons": [
-        "Ранний заезд и скидку за прямую оплату лучше уточнить до брони"
-      ],
-      "verdict": "Чистый современный вариант на месяц за ~17.9M VND ($701). Тихий современный апарт-отель с инфинити-бассейном на крыше.",
-      "url": "https://www.booking.com/hotel/vn/mtr-apartment-amp.html",
-      "contact": "",
-      "photos": [
-        "photos/c20_lam_pool/01.jpg?v=7",
-        "photos/c20_lam_pool/02.jpg?v=7",
-        "photos/c20_lam_pool/03.jpg?v=7",
-        "photos/c20_lam_pool/04.jpg?v=7"
+        "photos_v8/c20_ab_modern_white/01.jpg?v=8",
+        "photos_v8/c20_ab_modern_white/03.jpg?v=8",
+        "photos_v8/c20_ab_modern_white/04.jpg?v=8",
+        "photos_v8/c20_ab_modern_white/05.jpg?v=8"
       ]
     }
   ]

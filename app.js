@@ -1169,7 +1169,7 @@
   async function boot() {
     try {
       syncSliderFill(DEFAULT_MAX_PRICE);
-      const res = await fetch('./data.json?v=7', { cache: 'no-store' });
+      const res = await fetch('./data.json?v=8', { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       state.meta = data.meta;
